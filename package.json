@@ -1,0 +1,19 @@
+{
+  "name": "playwright-e2e-tests",
+  "version": "1.0.0",
+  "description": "playwright tests with MCP",
+  "keywords": [
+    "playwright-e2e-tests",
+    "playwright-mcp",
+    "playwright-mcp-e2e"
+  ],
+  "license": "ISC",
+  "author": "Ravi Kumar Bulusu",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {},
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.10"
+  }
+}
